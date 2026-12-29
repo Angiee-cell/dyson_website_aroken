@@ -1,0 +1,16 @@
+:root {
+    /* font-family */
+    --font-family: 'NAMU Pro', sans-serif;
+
+    /* colors */
+    --header-color: #111111;
+    --main-color: #ffffff;
+    --accent-color: #c5358c;
+
+    /* container */
+    --container-width: 1360px;
+    --container-padding: 15px;
+
+    /* transitions */
+    --transition-time: 0.2s;
+}
